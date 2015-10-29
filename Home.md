@@ -1,4 +1,4 @@
-Welcome to the Comparative-Analysis-of-RNA-Families-Reveals-Distinct-Repertoires-for-Each-Domain-of-Life wiki!
+Welcome to RNA-Families wiki!
 
 **Hoeppner 2012, “Comparative Analysis of RNA Families Reveals Distinct Repertoires for Each Domain of Life”**
 
