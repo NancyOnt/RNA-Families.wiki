@@ -2,7 +2,8 @@ Welcome to RNA-Families wiki!
 
 **Hoeppner 2012, “Comparative Analysis of RNA Families Reveals Distinct Repertoires for Each Domain of Life”**
 
-Se analisa la distribución de las diferentes familias de Rfam (1446 familia), en los tres dominios de la vida. El 99% de las familias conocidas de RNA estan restringidas a un solo dominio, el 1% que se encuentras en los tres dominio corresponden a: 
+Se analisa la distribución de las diferentes familias de Rfam (1446 familia), en los tres dominios de la vida. El 99% de las familias conocidas de RNA estan restringidas a un solo dominio, el 1% que se encuentras en los tres dominio corresponden a:
+ 
 ‘only five families (small subunit (SSU) and 5S rRNAs, tRNA, RNase P RNA, signal recognition particle RNA (SRP RNA) with four showing evidence of HGT (group I & II introns, organellar large subunit (LSU) rRNA, IsrR RNA)’
 
 Hacen un analisis filogenético del riboswitch de Tiamina de ThiC, en la filogénia se muestra que las secuencias de eucariontes se agrupan más cercanas a las de proteobacterias (eviencia de transferencia horizontal) Por lo que se puede concluir que no hay transferencia vertical del riboswitch en los linajes.
